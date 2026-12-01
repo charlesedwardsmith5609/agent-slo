@@ -270,7 +270,7 @@ and fails if promtool is missing (`REQUIRE_PROMTOOL=1`) rather than skipping tho
 release) is optional locally; the tests that need it are skipped without it.
 
 Dependabot (`.github/dependabot.yml`) proposes weekly updates for the GitHub Actions in the workflow and for pip
-dependencies. It does not see the tool versions and promtool pinned inside `ci.yml`; bump those by hand. The
+dependencies, and waits 7 days after a release before proposing it (`cooldown`). It does not see the tool versions and promtool pinned inside `ci.yml`; bump those by hand. The
 slo-toolkit pin is deliberate, so a Dependabot PR for it is a design change: check compatibility and update
 `REQUIREMENTS.md` with the pin.
 
